@@ -51,7 +51,6 @@
   a:hover{text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px}
   a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:4px}
   ::selection{background:#dbeafe}
-  .br-desktop{display:inline}
 
   .wrap{width:100%; max-width:960px; margin:0 auto; padding:0 40px}
 
@@ -71,6 +70,8 @@
   .role span{white-space:nowrap}
   .role span + span::before{content:"·"; margin:0 .6em; color:#cbd5e1; font-weight:400}
   .tagline{margin-top:22px; max-width:30em; font-size:21px; font-weight:450; line-height:1.6; letter-spacing:-.025em; color:#374151; text-wrap:balance}
+  .tagline .tl-part{display:inline}
+  @media (min-width:761px){.tagline .tl-part{display:block}}
 
   .contact{display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:32px; font-size:15px; font-weight:500; line-height:1.5}
   .contact li{white-space:nowrap}
@@ -223,7 +224,6 @@
     h1 .en{font-size:11.5px}
     .role{font-size:15px; margin-top:12px}
     .tagline{margin-top:18px; font-size:18px; max-width:none; line-height:1.62}
-    .br-desktop{display:none}
     .contact{margin-top:26px; gap:10px 22px; font-size:14.5px}
     .keywords{margin-top:22px; gap:6px 14px; font-size:13px}
     .hero-facts{grid-template-columns:1fr; gap:4px 0; margin-top:30px; padding-top:16px}
@@ -307,7 +307,6 @@
     .hero-facts{margin-top:12px; padding-top:8px; gap:2px 16px}
     .facts-label{font-size:7.6pt}
     .hero-facts p{font-size:8.6pt; line-height:1.6}
-    .br-desktop{display:none}
 
     .stats-band{margin-top:14px; padding:10px 14px; border:1px solid var(--line); border-radius:8px}
     .stat{padding:0 12px}
@@ -389,7 +388,7 @@
     <div class="intro">
       <h1><span class="name">김신희</span><span class="en">Kim Shinhee</span></h1>
       <p class="role"><span>Backend</span><span>Full-Stack</span><span>AI-Driven Developer</span></p>
-      <p class="tagline">문제를 찾아 자동화하고, 개발부터 배포⁠·⁠운영까지<br class="br-desktop">끝까지 책임지는 신입 개발자</p>
+      <p class="tagline"><span class="tl-part">문제를 찾아 자동화하고, 개발부터 배포⁠·⁠운영까지</span> <span class="tl-part">끝까지 책임지는 신입 개발자</span></p>
 
       <ul class="contact" aria-label="연락처와 링크">
         <li><a href="mailto:dev.shinheekim@gmail.com">dev.shinheekim@gmail.com</a></li>
