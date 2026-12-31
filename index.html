@@ -44,6 +44,8 @@
   h1,h2,h3,h4,p,li,.tag,.pill,.role,.keywords li,.contact a{word-break:keep-all; overflow-wrap:break-word}
   h1,h2,h3,h4{text-wrap:balance; margin:0}
   p{margin:0; text-wrap:pretty}
+  li{text-wrap:pretty}
+  .nw{white-space:nowrap}
   ul{margin:0; padding:0; list-style:none}
   a{color:var(--accent); text-decoration:none}
   a:hover{text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px}
@@ -189,7 +191,7 @@
   .act li::before{content:""; position:absolute; left:1px; top:.72em; width:5px; height:5px; border-radius:50%; background:#cbd5e1}
   .act b{font-weight:600; color:var(--ink); letter-spacing:-.015em}
   .act .when{font-size:13px; color:var(--muted); white-space:nowrap}
-  .act .desc{display:block; margin-top:2px; font-size:14px; color:var(--body); line-height:1.65}
+  .act .desc{display:block; margin-top:2px; font-size:14px; color:var(--body); line-height:1.65; text-wrap:pretty}
 
   .skills{background:var(--surface); border-radius:16px; padding:28px 30px 30px}
   .skill-group + .skill-group{margin-top:18px}
@@ -387,7 +389,7 @@
     <div class="intro">
       <h1><span class="name">김신희</span><span class="en">Kim Shinhee</span></h1>
       <p class="role"><span>Backend</span><span>Full-Stack</span><span>AI-Driven Developer</span></p>
-      <p class="tagline">문제를 찾아 자동화하고, 개발부터 배포·운영까지<br class="br-desktop">끝까지 책임지는 신입 개발자</p>
+      <p class="tagline">문제를 찾아 자동화하고, 개발부터 배포⁠·⁠운영까지<br class="br-desktop">끝까지 책임지는 신입 개발자</p>
 
       <ul class="contact" aria-label="연락처와 링크">
         <li><a href="mailto:dev.shinheekim@gmail.com">dev.shinheekim@gmail.com</a></li>
@@ -399,18 +401,18 @@
         <li>#개발부터 배포까지 End-to-End</li>
         <li>#LLM 업무 자동화</li>
         <li>#이커머스 API 연동</li>
-        <li>#웹 크롤링 · AI 요약</li>
+        <li>#웹 크롤링 · AI 요약</li>
         <li>#성능 개선</li>
         <li>#장애 대응</li>
-        <li>#사용자 인증 · 토큰</li>
+        <li>#사용자 인증 · 토큰</li>
         <li>#AI 코딩 에이전트</li>
         <li>#AWS 클라우드 운영</li>
       </ul>
 
       <div class="hero-facts" aria-label="직접 구현 핵심">
         <span class="facts-label">직접 구현</span>
-        <p><b>IT-CAST</b> — Java·Jsoup 웹 크롤링·스케줄링 + OpenAI API AI 요약</p>
-        <p><b>(주)코드명인</b> — LLM 문의 분류·자동 응답 + 번개장터 API 배송 조회</p>
+        <p><b>IT-CAST</b> — Java⁠·⁠Jsoup 웹 크롤링⁠·⁠스케줄링 + OpenAI API AI 요약</p>
+        <p><b>(주)코드명인</b> — LLM 문의 분류⁠·⁠자동 응답 + 번개장터 API 배송 조회</p>
       </div>
     </div>
   </div>
@@ -430,14 +432,14 @@
         <div class="k">CSV 14만 건 적재<br><span class="src">(주)코드명인 인턴</span></div>
       </div>
       <div class="stat">
-        <div class="s">데드락 재현 · 검증</div>
+        <div class="s">데드락 재현 · 검증</div>
         <div class="v">30건 <span class="to">→</span> 0건</div>
         <div class="k">동시 승인 요청 이슈 해결<br><span class="src">Ddu-ru</span></div>
       </div>
       <div class="stat">
-        <div class="s">개발 → 배포 · 운영</div>
-        <div class="v">CI/CD · AWS</div>
-        <div class="k">GitHub Actions · Docker<br>EC2 · ECR · RDS</div>
+        <div class="s">개발 → 배포 · 운영</div>
+        <div class="v">CI/CD · AWS</div>
+        <div class="k">GitHub Actions · Docker<br>EC2 · ECR · RDS</div>
       </div>
     </div>
   </div>
@@ -450,7 +452,7 @@
     <div class="sec-head">
       <span class="sec-num">01</span>
       <h2 id="projects-title">대표 프로젝트</h2>
-      <p class="sec-sub">실무 경험 · 백엔드 · 크롤링/AI 자동화 · 인증</p>
+      <p class="sec-sub">실무 경험 · 백엔드 · 크롤링/AI 자동화 · 인증</p>
     </div>
 
     <!-- 1. 코드명인 -->
@@ -462,7 +464,7 @@
           <span class="pill gray">글로벌 이커머스 플랫폼 협력 기업</span>
         </div>
       </div>
-      <p class="p-meta">고객 문의 AI 자동 응대 · 이커머스 API 연동 · 대용량 데이터 적재·조회 성능 개선</p>
+      <p class="p-meta">고객 문의 AI 자동 응대 · 이커머스 API 연동 · 대용량 데이터 적재⁠·⁠조회 성능 개선</p>
 
       <div class="metrics">
         <div class="metric">
@@ -475,29 +477,29 @@
         </div>
         <div class="metric">
           <div class="mv">번개장터 API</div>
-          <div class="md">배송 현황 조회 · 자동 안내 연동</div>
+          <div class="md">배송 현황 조회 · 자동 안내 연동</div>
         </div>
       </div>
 
       <ul class="bullets">
-        <li><strong>AI 문의 분류·라우팅 자동화</strong> — 고객 문의가 들어오면 답변·문의 내용을 AI로 분류해 처리하는 흐름을 구현.</li>
-        <li><strong>문의 유형별 자동 처리</strong> — 단순 인사는 AI가 인사말을 자동 전달하고, 배송 문의는 <strong>번개장터 API</strong>로 배송 현황을 조회해 자동 안내하며, 답변이 어려운 문의는 담당자(사람)에게 직접 연결(핸드오프).</li>
-        <li><strong>최초 응답 시간 3일 → 10분</strong> — 고객 문의를 직접 처리하며 첫 답변까지 3일이 걸리는 병목을 확인 → 자주 묻는 질문과 불편 요소를 정리 → LLM 기반 자동 응답 구현.</li>
-        <li><strong>CSV 14만 건 적재 1시간 → 11초</strong> — JDBC 일괄 삽입 방식으로 적재 성능을 개선.</li>
-        <li><strong>조회 응답 속도 개선</strong> — 복합 인덱스 설계로 조회 성능 개선.</li>
+        <li><strong>AI 문의 분류⁠·⁠라우팅 자동화</strong> — 고객 문의가 들어오면 답변⁠·⁠문의 내용을 AI로 분류해 처리하는 흐름을 구현.</li>
+        <li><strong>문의 유형별 자동 처리</strong> — 단순 인사는 AI가 인사말을 자동 전달하고, 배송 문의는 <strong>번개장터 API</strong>로 배송 현황을 조회해 자동 안내하며, 답변이 어려운 문의는 담당자(사람)에게 직접 연결(핸드오프).</li>
+        <li><strong>최초 응답 시간 3일 → 10분</strong> — 고객 문의를 직접 처리하며 첫 답변까지 3일이 걸리는 병목을 확인 → 자주 묻는 질문과 불편 요소를 정리 → LLM 기반 자동 응답 구현.</li>
+        <li><strong>CSV 14만 건 적재 1시간 → 11초</strong> — JDBC 일괄 삽입 방식으로 적재 성능을 개선.</li>
+        <li><strong>조회 응답 속도 개선</strong> — 복합 인덱스 설계로 조회 성능 개선.</li>
       </ul>
     </article>
 
     <!-- 2. Ddu-ru -->
     <article class="project">
       <div class="p-head">
-        <h3 class="p-title">Ddu-ru (뚜르) — 여행 동행 매칭 서비스</h3>
+        <h3 class="p-title">Ddu-ru (뚜르) — 여행 동행 매칭 서비스</h3>
         <div class="p-pills">
           <span class="pill">백엔드 2명</span>
-          <span class="pill gray">담당: 채팅·매칭</span>
+          <span class="pill gray">담당: 채팅⁠·⁠매칭</span>
         </div>
       </div>
-      <p class="p-meta">2025.08 ~ 2026.12 · 여행 동행 매칭 · 그룹 채팅 · 일정 공유 서비스</p>
+      <p class="p-meta"><span class="nw">2025.08 ~ 2026.12</span> · 여행 동행 매칭 · 그룹 채팅 · 일정 공유 서비스</p>
       <p class="p-links"><span class="lbl">GitHub</span><a href="https://github.com/ddu-ru/ddu-ru-backend" target="_blank" rel="noopener">github.com/ddu-ru/ddu-ru-backend</a><a href="https://github.com/ddu-ru/ddu-ru-admin" target="_blank" rel="noopener">github.com/ddu-ru/ddu-ru-admin</a></p>
 
       <div class="metrics">
@@ -510,24 +512,24 @@
           <div class="md">GitHub Actions 자동 검증</div>
         </div>
         <div class="metric">
-          <div class="mv">EC2·ECR·RDS</div>
-          <div class="md">Docker 기반 배포·운영 자동화</div>
+          <div class="mv">EC2⁠·⁠ECR⁠·⁠RDS</div>
+          <div class="md">Docker 기반 배포⁠·⁠운영 자동화</div>
         </div>
       </div>
 
       <div class="scope">
         <div class="scope-title">김신희 담당 도메인</div>
         <ul class="bullets">
-          <li><strong>채팅 · 매칭</strong> — 백엔드 2명 중 채팅·매칭 도메인 담당.</li>
+          <li><strong>채팅 · 매칭</strong> — 백엔드 2명 중 채팅⁠·⁠매칭 도메인 담당.</li>
         </ul>
       </div>
 
       <ul class="bullets">
-        <li><strong>장애 대응</strong> — 동시 승인 요청/데드락 이슈를 재현·검증해 <strong>데드락 30건 → 0건</strong>으로 해결.</li>
-        <li><strong>데이터 정합성</strong> — DB 커밋 후 메시지·읽음 상태를 반영하고, 재접속 시 REST 재조회로 복구하도록 설계해 데이터-화면 불일치를 개선.</li>
-        <li><strong>인프라·배포</strong> — GitHub Actions PR CI 테스트와 Docker + <strong>AWS EC2·ECR·RDS</strong> 기반 배포·운영 자동화.</li>
-        <li><strong>운영 도구</strong> — 운영자 기준 데이터 관리를 위한 <strong>관리자 웹(Admin)</strong> 구축.</li>
-        <li><strong>AI 활용</strong> — <strong>AI 코딩 에이전트</strong>를 활용해 별도 <strong>iOS 클라이언트</strong>를 구현하고 백엔드 API와 연동.</li>
+        <li><strong>장애 대응</strong> — 동시 승인 요청/데드락 이슈를 재현⁠·⁠검증해 <strong>데드락 30건 → 0건</strong>으로 해결.</li>
+        <li><strong>데이터 정합성</strong> — DB 커밋 후 메시지⁠·⁠읽음 상태를 반영하고, 재접속 시 REST 재조회로 복구하도록 설계해 데이터-화면 불일치를 개선.</li>
+        <li><strong>인프라⁠·⁠배포</strong> — GitHub Actions PR CI 테스트와 Docker + <strong>AWS EC2⁠·⁠ECR⁠·⁠RDS</strong> 기반 배포⁠·⁠운영 자동화.</li>
+        <li><strong>운영 도구</strong> — 운영자 기준 데이터 관리를 위한 <strong>관리자 웹(Admin)</strong> 구축.</li>
+        <li><strong>AI 활용</strong> — <strong>AI 코딩 에이전트</strong>를 활용해 별도 <strong>iOS 클라이언트</strong>를 구현하고 백엔드 API와 연동.</li>
       </ul>
 
       <div class="stack-block">
@@ -541,21 +543,21 @@
     <!-- 3. IT-CAST -->
     <article class="project">
       <div class="p-head">
-        <h3 class="p-title">IT-CAST — IT 블로그·뉴스 자동 수집·요약·발송 서비스</h3>
+        <h3 class="p-title">IT-CAST — IT 블로그⁠·⁠뉴스 자동 수집⁠·⁠요약⁠·⁠발송 서비스</h3>
         <div class="p-pills">
           <span class="pill">5인 팀 프로젝트</span>
-          <span class="pill gray">크롤링 · AI 요약 직접 담당</span>
+          <span class="pill gray">크롤링 · AI 요약 직접 담당</span>
         </div>
       </div>
-      <p class="p-meta">2024.12.02 ~ 2025.01.06</p>
+      <p class="p-meta"><span class="nw">2024.12.02 ~ 2025.01.06</span></p>
       <p class="p-links"><span class="lbl">GitHub</span><a href="https://github.com/Crowrong/it-cast" target="_blank" rel="noopener">github.com/Crowrong/it-cast</a></p>
-      <p class="p-desc">매일 문자·이메일로 최신 IT 블로그·뉴스를 자동 수집·요약·발송하는 구독 서비스. 구독 시 전달 방식(이메일/문자), 구독 유형(IT블로그/IT뉴스), 관심 분야(프론트/백엔드)를 선택할 수 있고, Admin에서 발송 콘텐츠를 미리 검수합니다.</p>
+      <p class="p-desc">매일 문자⁠·⁠이메일로 최신 IT 블로그⁠·⁠뉴스를 자동 수집⁠·⁠요약⁠·⁠발송하는 구독 서비스. 구독 시 전달 방식(이메일/문자), 구독 유형(IT블로그/IT뉴스), 관심 분야(프론트/백엔드)를 선택할 수 있고, Admin에서 발송 콘텐츠를 미리 검수합니다.</p>
 
       <div class="scope">
         <div class="scope-title">김신희 직접 담당</div>
         <ul class="bullets">
-          <li><strong>웹 크롤링 · 스케줄링</strong> — Java·Jsoup 기반으로 IT 블로그·뉴스를 수집하는 <strong>웹 크롤링</strong>과 자동 수집·발송 <strong>스케줄링</strong> 구현.</li>
-          <li><strong>AI 요약</strong> — <strong>OpenAI API</strong>를 연동해 수집한 IT 블로그·뉴스 기사를 <strong>AI 요약</strong>하는 기능 구현.</li>
+          <li><strong>웹 크롤링 · 스케줄링</strong> — Java⁠·⁠Jsoup 기반으로 IT 블로그⁠·⁠뉴스를 수집하는 <strong>웹 크롤링</strong>과 자동 수집⁠·⁠발송 <strong>스케줄링</strong> 구현.</li>
+          <li><strong>AI 요약</strong> — <strong>OpenAI API</strong>를 연동해 수집한 IT 블로그⁠·⁠뉴스 기사를 <strong>AI 요약</strong>하는 기능 구현.</li>
         </ul>
       </div>
 
@@ -569,43 +571,43 @@
       <div class="team">
         <div class="team-label">팀 프로젝트 전체 구성 <span class="team-size">5인 공동</span></div>
         <div class="module-grid">
-          <div class="module"><b>common</b>도메인·공통 설정·JWT·로깅</div>
-          <div class="module"><b>b2c</b>소셜 로그인·인증·회원 관리</div>
-          <div class="module mine"><b>schedule</b>블로그·뉴스 크롤링 / 발송 스케줄링 / AI 요약 <span class="who">김신희 담당</span></div>
-          <div class="module"><b>admin</b>관리자 검수 CRUD·히스토리 조회·CSV 다운로드·메일 발송</div>
+          <div class="module"><b>common</b>도메인⁠·⁠공통 설정⁠·⁠JWT⁠·⁠로깅</div>
+          <div class="module"><b>b2c</b>소셜 로그인⁠·⁠인증⁠·⁠회원 관리</div>
+          <div class="module mine"><b>schedule</b>블로그⁠·⁠뉴스 크롤링 / 발송 스케줄링 / AI 요약 <span class="who">김신희 담당</span></div>
+          <div class="module"><b>admin</b>관리자 검수 CRUD⁠·⁠히스토리 조회⁠·⁠CSV 다운로드⁠·⁠메일 발송</div>
         </div>
 
         <div class="stack-block">
-          <span class="stack-label">팀 전체 구성 스택 · 운영 환경</span>
+          <span class="stack-label">팀 전체 구성 스택 · 운영 환경</span>
           <div class="stack">
-            <span class="tag">JPA</span><span class="tag">QueryDSL</span><span class="tag">MySQL</span><span class="tag">Redis</span><span class="tag">JWT</span><span class="tag">Kakao 소셜 로그인</span><span class="tag">WebClient</span><span class="tag">AWS SES (이메일)</span><span class="tag">CoolSMS SDK (문자)</span><span class="tag">OpenCSV</span><span class="tag">GitHub Actions</span><span class="tag">Docker Compose</span><span class="tag">AWS EC2·RDS·ElastiCache·S3·CodeDeploy</span><span class="tag">Grafana · Loki · Promtail · Logback</span>
+            <span class="tag">JPA</span><span class="tag">QueryDSL</span><span class="tag">MySQL</span><span class="tag">Redis</span><span class="tag">JWT</span><span class="tag">Kakao 소셜 로그인</span><span class="tag">WebClient</span><span class="tag">AWS SES (이메일)</span><span class="tag">CoolSMS SDK (문자)</span><span class="tag">OpenCSV</span><span class="tag">GitHub Actions</span><span class="tag">Docker Compose</span><span class="tag">AWS EC2⁠·⁠RDS⁠·⁠ElastiCache⁠·⁠S3⁠·⁠CodeDeploy</span><span class="tag">Grafana · Loki · Promtail · Logback</span>
           </div>
         </div>
 
         <ul class="bullets">
-          <li><strong>팀 전체 서비스</strong> — AWS SES(이메일)·CoolSMS SDK(문자) 자동 발송, 구독 유형·관심 분야 선택, 관리자 검수 CRUD·히스토리 조회·CSV 다운로드·메일 발송</li>
-          <li><strong>팀 인프라·운영</strong> — AWS EC2·RDS·ElastiCache·S3·CodeDeploy + Docker Compose 배포, Grafana·Loki·Promtail·Logback 로깅·모니터링, GitHub Actions CI</li>
+          <li><strong>팀 전체 서비스</strong> — AWS SES(이메일)⁠·⁠CoolSMS SDK(문자) 자동 발송, 구독 유형⁠·⁠관심 분야 선택, 관리자 검수 CRUD⁠·⁠히스토리 조회⁠·⁠CSV 다운로드⁠·⁠메일 발송</li>
+          <li><strong>팀 인프라⁠·⁠운영</strong> — AWS EC2⁠·⁠RDS⁠·⁠ElastiCache⁠·⁠S3⁠·⁠CodeDeploy + Docker Compose 배포, Grafana⁠·⁠Loki⁠·⁠Promtail⁠·⁠Logback 로깅⁠·⁠모니터링, GitHub Actions CI</li>
         </ul>
       </div>
-      <p class="p-note"><b>표기 안내</b> · 위 “김신희 직접 담당”이 개인 기여 영역이고, 나머지 모듈·스택·인프라는 5인 팀 프로젝트 전체 구성입니다.</p>
+      <p class="p-note"><b>표기 안내</b> · 위 “김신희 직접 담당”이 개인 기여 영역이고, 나머지 모듈⁠·⁠스택⁠·⁠인프라는 5인 팀 프로젝트 전체 구성입니다.</p>
     </article>
 
     <!-- 4. taesin-identity-provider -->
     <article class="project">
       <div class="p-head">
-        <h3 class="p-title">taesin-identity-provider — 인증·토큰 서비스</h3>
+        <h3 class="p-title">taesin-identity-provider — 인증⁠·⁠토큰 서비스</h3>
         <div class="p-pills">
           <span class="pill">인증 공통 모듈</span>
         </div>
       </div>
-      <p class="p-meta">2026.03 ~ 2026.06</p>
+      <p class="p-meta"><span class="nw">2026.03 ~ 2026.06</span></p>
       <p class="p-links"><span class="lbl">GitHub</span><a href="https://github.com/taesin-company/taesin-identity-provider" target="_blank" rel="noopener">github.com/taesin-company/taesin-identity-provider</a></p>
-      <p class="p-desc">인증 기능을 독립 서비스로 분리해 여러 서비스에서 공통으로 사용할 수 있도록 설계한 인증 서버. 로그인·소셜 로그인·JWT·비밀번호 정책·로그인 입력 검증을 한곳에서 관리해 반복되는 인증 구현 비용을 줄이는 것을 목표로 합니다.</p>
+      <p class="p-desc">인증 기능을 독립 서비스로 분리해 여러 서비스에서 공통으로 사용할 수 있도록 설계한 인증 서버. 로그인⁠·⁠소셜 로그인⁠·⁠JWT⁠·⁠비밀번호 정책⁠·⁠로그인 입력 검증을 한곳에서 관리해 반복되는 인증 구현 비용을 줄이는 것을 목표로 합니다.</p>
 
       <ul class="bullets">
-        <li><strong>로그인</strong> — 일반 로그인(ID/Password) 기본 인증 제공, <strong>카카오·구글 소셜 로그인</strong> 통합 관리.</li>
-        <li><strong>토큰</strong> — JWT 기반 <strong>Access Token / Refresh Token 발급·검증</strong>.</li>
-        <li><strong>계정 보호</strong> — 비밀번호 안전화·정책 관리, 로그인 입력 검증, 사용자 계정과 여러 로그인 수단 연계.</li>
+        <li><strong>로그인</strong> — 일반 로그인(ID/Password) 기본 인증 제공, <strong>카카오⁠·⁠구글 소셜 로그인</strong> 통합 관리.</li>
+        <li><strong>토큰</strong> — JWT 기반 <strong>Access Token / Refresh Token 발급⁠·⁠검증</strong>.</li>
+        <li><strong>계정 보호</strong> — 비밀번호 안전화⁠·⁠정책 관리, 로그인 입력 검증, 사용자 계정과 여러 로그인 수단 연계.</li>
       </ul>
 
       <div class="stack-block">
@@ -614,7 +616,7 @@
           <span class="tag">Java 17</span><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">Spring Data JPA</span><span class="tag">Spring Data Redis</span><span class="tag">OAuth2 Client</span><span class="tag">PostgreSQL</span><span class="tag">Nimbus JOSE JWT</span><span class="tag">Gradle</span><span class="tag">Docker Compose</span>
         </div>
       </div>
-      <p class="p-note"><b>설계 범위</b> · 서비스별 도메인 로직·UI를 제외한 인증 공통 모듈에 집중했습니다. (Role/Permission 세분화·MFA·알림은 프로젝트 범위 외)</p>
+      <p class="p-note"><b>설계 범위</b> · 서비스별 도메인 로직⁠·⁠UI를 제외한 인증 공통 모듈에 집중했습니다. (Role/Permission 세분화⁠·⁠MFA⁠·⁠알림은 프로젝트 범위 외)</p>
     </article>
   </section>
 
@@ -622,8 +624,8 @@
   <section class="section" id="about" aria-labelledby="about-title">
     <div class="sec-head">
       <span class="sec-num">02</span>
-      <h2 id="about-title">학력 · 자격증 · 활동 · 기술 스택</h2>
-      <p class="sec-sub">Education · Certificates · Activities · Skills</p>
+      <h2 id="about-title">학력 · 자격증 · 활동 · 기술 스택</h2>
+      <p class="sec-sub">Education · Certificates · Activities · Skills</p>
     </div>
 
     <div class="about-grid">
@@ -650,11 +652,11 @@
         </div>
 
         <div class="block">
-          <h3>교육 · 활동</h3>
+          <h3>교육 · 활동</h3>
           <ul class="act">
-            <li><b>내일배움캠프 Spring 3기</b> <span class="when">· 2024.08 ~ 2025.03</span></li>
-            <li><b>멋쟁이사자처럼 성공회대 12기</b> <span class="when">· 2024</span><span class="desc">학교 대표 및 튜터 — 강의 자료 제작, 20명 이상 대상 세션 진행 및 코드 리뷰</span></li>
-            <li><b>GDG on Campus SKHU</b> <span class="when">· ~2026.12</span></li>
+            <li><b>내일배움캠프 Spring 3기</b> <span class="when">⁠·⁠ 2024.08 ~ 2025.03</span></li>
+            <li><b>멋쟁이사자처럼 성공회대 12기</b> <span class="when">⁠·⁠ 2024</span><span class="desc">학교 대표 및 튜터 — 강의 자료 제작, 20명 이상 대상 세션 진행 및 코드 리뷰</span></li>
+            <li><b>GDG on Campus SKHU</b> <span class="when">⁠·⁠ ~2026.12</span></li>
           </ul>
         </div>
       </div>
@@ -666,23 +668,23 @@
           <div class="chips"><span class="tag">Java 17</span></div>
         </div>
         <div class="skill-group">
-          <div class="sg-name">Backend · Auth</div>
+          <div class="sg-name">Backend · Auth</div>
           <div class="chips"><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">Spring Data JPA</span><span class="tag">QueryDSL</span><span class="tag">OAuth2 Client</span><span class="tag">JWT (Nimbus JOSE)</span><span class="tag">WebClient</span><span class="tag">Jsoup</span></div>
         </div>
         <div class="skill-group">
-          <div class="sg-name">Database · Cache</div>
+          <div class="sg-name">Database · Cache</div>
           <div class="chips"><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">ElastiCache</span></div>
         </div>
         <div class="skill-group">
-          <div class="sg-name">Cloud · Infra · DevOps</div>
+          <div class="sg-name">Cloud · Infra · DevOps</div>
           <div class="chips"><span class="tag">AWS EC2</span><span class="tag">AWS RDS</span><span class="tag">AWS ECR</span><span class="tag">AWS S3</span><span class="tag">AWS CodeDeploy</span><span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">GitHub Actions</span></div>
         </div>
         <div class="skill-group">
-          <div class="sg-name">AI · External API · Messaging</div>
+          <div class="sg-name">AI · External API · Messaging</div>
           <div class="chips"><span class="tag">OpenAI API</span><span class="tag">번개장터 API</span><span class="tag">AWS SES</span><span class="tag">CoolSMS</span><span class="tag">FCM</span><span class="tag">Kakao 소셜 로그인</span><span class="tag">OpenCSV</span></div>
         </div>
         <div class="skill-group">
-          <div class="sg-name">Monitoring · Client</div>
+          <div class="sg-name">Monitoring · Client</div>
           <div class="chips"><span class="tag">Grafana</span><span class="tag">Loki</span><span class="tag">Promtail</span><span class="tag">Logback</span><span class="tag">iOS 클라이언트 (AI 코딩 에이전트 활용)</span></div>
         </div>
       </div>
